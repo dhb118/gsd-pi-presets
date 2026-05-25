@@ -1,0 +1,38 @@
+{
+  "solo-balanced": {
+    "title": "Solo · Balanced",
+    "description": "Single developer workflow with balanced token profile — skips phase research, smart context, standard verification.",
+    "tags": ["solo", "balanced"],
+    "author": "open-gsd"
+  },
+  "solo-budget": {
+    "title": "Solo · Budget",
+    "description": "Fast solo runs with minimal tokens — skips slice research, lighter verification, no git automation.",
+    "tags": ["solo", "budget"],
+    "author": "open-gsd"
+  },
+  "solo-quality": {
+    "title": "Solo · Quality",
+    "description": "Solo workflow with strict verification and full context — for high-stakes changes without team git overhead.",
+    "tags": ["solo", "quality"],
+    "author": "open-gsd"
+  },
+  "team-balanced": {
+    "title": "Team · Balanced",
+    "description": "Default team setup — worktrees, PR automation, notifications, smart context, standard verification.",
+    "tags": ["team", "balanced"],
+    "author": "open-gsd"
+  },
+  "team-budget": {
+    "title": "Team · Budget",
+    "description": "Ship quickly with team git isolation — skips extra research phases and verification for lower token use.",
+    "tags": ["team", "budget"],
+    "author": "open-gsd"
+  },
+  "team-quality": {
+    "title": "Team · Quality",
+    "description": "Team workflow with quality token profile — worktrees, notifications, strict verification.",
+    "tags": ["team", "quality"],
+    "author": "open-gsd"
+  }
+}
